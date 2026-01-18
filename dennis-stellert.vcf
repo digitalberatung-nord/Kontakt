@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Stellert;Dennis;;;
+FN:Dennis Stellert
+ORG:Digitalberatung-Nord
+TITLE:IT-Dienstleistung & Digitalberatung
+TEL;TYPE=WORK,VOICE:+491715887567
+EMAIL;TYPE=WORK:dennis.stellert@digitalberatung-nord.de
+URL:https://digitalberatung-nord.de
+ADR;TYPE=WORK:;;Bernhardstraße 84;Nordenham;;26954;Deutschland
+END:VCARD
